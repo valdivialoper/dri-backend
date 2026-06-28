@@ -1,0 +1,169 @@
+ID,Nombre,DPA,ID_Provincia
+1,Sandino,2101,1
+2,Mantua,2102,1
+3,Minas de Matahambre,2103,1
+4,Viñales,2104,1
+5,La Palma,2105,1
+6,Los Palacios,2106,1
+7,Consolación del Sur,2107,1
+8,Pinar del Río,2108,1
+9,San Luis,2109,1
+10,San Juan y Martínez,2110,1
+11,Guane,2111,1
+12,Bahía Honda,2201,2
+13,Mariel,2202,2
+14,Guanajay,2203,2
+15,Caimito,2204,2
+16,Bauta,2205,2
+17,San Antonio de los Baños,2206,2
+18,Güira de Melena,2207,2
+19,Alquízar,2208,2
+20,Artemisa,2209,2
+21,Candelaria,2210,2
+22,San Cristóbal,2211,2
+23,Playa,2301,3
+24,Plaza de la Revolución,2302,3
+25,Centro Habana,2303,3
+26,La Habana Vieja,2304,3
+27,Regla,2305,3
+28,La Habana del Este,2306,3
+29,Guanabacoa,2307,3
+30,San Miguel del Padrón,2308,3
+31,Diez de Octubre,2309,3
+32,Cerro,2310,3
+33,Marianao,2311,3
+34,La Lisa,2312,3
+35,Boyeros,2313,3
+36,Arroyo Naranjo,2314,3
+37,Cotorro,2315,3
+38,Bejucal,2401,4
+39,San José de las Lajas,2402,4
+40,Jaruco,2403,4
+41,Santa Cruz del Norte,2404,4
+42,Madruga,2405,4
+43,Nueva Paz,2406,4
+44,San Nicolás,2407,4
+45,Güines,2408,4
+46,Melena del Sur,2409,4
+47,Batabanó,2410,4
+48,Quivicán,2411,4
+49,Matanzas,2501,5
+50,Cárdenas,2502,5
+51,Martí,2503,5
+52,Colón,2504,5
+53,Perico,2505,5
+54,Jovellanos,2506,5
+55,Pedro Betancourt,2507,5
+56,Limonar,2508,5
+57,Unión de Reyes,2509,5
+58,Ciénaga de Zapata,2510,5
+59,Jagüey Grande,2511,5
+60,Calimete,2512,5
+61,Los Arabos,2513,5
+62,Corralillo,2601,6
+63,Quemado de Güines,2602,6
+64,Sagua la Grande,2603,6
+65,Encrucijada,2604,6
+66,Camajuaní,2605,6
+67,Caibarién,2606,6
+68,Remedios,2607,6
+69,Placetas,2608,6
+70,Santa Clara,2609,6
+71,Cifuentes,2610,6
+72,Santo Domingo,2611,6
+73,Ranchuelo,2612,6
+74,Manicaragua,2613,6
+75,Aguada de Pasajeros,2701,7
+76,Rodas,2702,7
+77,Palmira,2703,7
+78,Lajas,2704,7
+79,Cruces,2705,7
+80,Cumanayagua,2706,7
+81,Cienfuegos,2707,7
+82,Abreus,2708,7
+83,Yaguajay,2801,8
+84,Jatibonico,2802,8
+85,Taguasco,2803,8
+86,Cabaiguán,2804,8
+87,Fomento,2805,8
+88,Trinidad,2806,8
+89,Sancti Spíritus,2807,8
+90,La Sierpe,2808,8
+91,Chambas,2901,9
+92,Morón,2902,9
+93,Bolivia,2903,9
+94,Primero de Enero,2904,9
+95,Ciro Redondo,2905,9
+96,Florencia,2906,9
+97,Majagua,2907,9
+98,Ciego de Ávila,2908,9
+99,Venezuela,2909,9
+100,Baraguá,2910,9
+101,Carlos Manuel de Céspedes,3001,10
+102,Esmeralda,3002,10
+103,Sierra de Cubitas,3003,10
+104,Minas,3004,10
+105,Nuevitas,3005,10
+106,Guáimaro,3006,10
+107,Sibanicú,3007,10
+108,Camagüey,3008,10
+109,Florida,3009,10
+110,Vertientes,3010,10
+111,Jimaguayú,3011,10
+112,Najasa,3012,10
+113,Santa Cruz del Sur,3013,10
+114,Manatí,3101,11
+115,Puerto Padre,3102,11
+116,Jesús Menéndez,3103,11
+117,Majibacoa,3104,11
+118,Las Tunas,3105,11
+119,Jobabo,3106,11
+120,Colombia,3107,11
+121,Amancio,3108,11
+122,Gibara,3201,12
+123,Rafael Freyre,3202,12
+124,Banes,3203,12
+125,Antilla,3204,12
+126,Báguanos,3205,12
+127,Holguín,3206,12
+128,Calixto García,3207,12
+129,Cacocum,3208,12
+130,Urbano Noris,3209,12
+131,Cueto,3210,12
+132,Mayarí,3211,12
+133,Frank País,3212,12
+134,Sagua de Tánamo,3213,12
+135,Moa,3214,12
+136,Río Cauto,3301,13
+137,Cauto Cristo,3302,13
+138,Jiguaní,3303,13
+139,Bayamo,3304,13
+140,Yara,3305,13
+141,Manzanillo,3306,13
+142,Campechuela,3307,13
+143,Media Luna,3308,13
+144,Niquero,3309,13
+145,Pilón,3310,13
+146,Bartolomé Masó,3311,13
+147,Buey Arriba,3312,13
+148,Guisa,3313,13
+149,Contramaestre,3401,14
+150,Mella,3402,14
+151,San Luis,3403,14
+152,Segundo Frente,3404,14
+153,Songo - La Maya,3405,14
+154,Santiago de Cuba,3406,14
+155,Palma Soriano,3407,14
+156,Tercer Frente,3408,14
+157,Guamá,3409,14
+158,El Salvador,3501,15
+159,Manuel Tames,3502,15
+160,Yateras,3503,15
+161,Baracoa,3504,15
+162,Maisí,3505,15
+163,Imías,3506,15
+164,San Antonio del Sur,3507,15
+165,Caimanera,3508,15
+166,Guantánamo,3509,15
+167,Niceto Pérez,3510,15
+168,Isla de la Juventud,4001,16

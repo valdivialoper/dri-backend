@@ -1,0 +1,13 @@
+Estimado/a {{ person_name }}
+
+Hemos detectado un nuevo inicio de sesión en su cuenta desde una dirección IP diferente a la última registrada. Aquí están los detalles del inicio de sesión:
+
+- Dirección IP: {{ remote_ip }}
+- Sistema: {{ user_agent }}
+- Fecha y Hora: {{ datetime }}
+
+Si usted realizó este inicio de sesión, no es necesario realizar ninguna acción. Sin embargo, si no reconoce esta actividad, le recomendamos que cambie su contraseña inmediatamente y se comunique con nuestro soporte para asegurar su cuenta.
+
+Gracias por su atención a este asunto.
+
+Atentamente, Equipo de DRI.

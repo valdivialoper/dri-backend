@@ -1,0 +1,63 @@
+COD,DESCRIPCIÓN
+01,Uniones Estatales
+02,Empresas Estatales
+03,Organizaciones Económicas Estatales tipo UP
+04,Bancos Estatales
+05,Unidades Presupuestadas
+06,Grupos Empresariales
+07,Unidades Presupuestadas con Tratamiento Especial
+08,Cooperativas No Agropecuarias
+09,OACE
+10,Organos
+11,Entidad Nacional
+12,EMPRESA FILIAL ESTATAL
+13,MIPYMES ESTATAL
+14,Mipyme Mixta Privada-Extranjera( mayoritariamente Privado)
+15,MIPYMES PRIVADAS
+16,Mipyme Mixta Estatal-Privado (Mayoritariamente Estatal)
+17,Mipyme Mixta Privado - Estatal (Mayoritariamente Privado)
+18,Mipyme Mixta Extranjera-Privada( mayoritariamente Extranjero)
+19,Organizaciones de Gestion Colectiva
+20,UBPC
+21,CPA
+22,CCS
+23,Empresas de entidades de Organizaciones Políticas y de Masas
+24,Empresas Mixtas (Mayoritariamente estatal )
+25,Sociedades Mercantiles
+26,Sucursales de Sociedades Mercantiles Extranjeras
+27,Bancos NO Estatales
+28,Sociedades Civiles
+29,Organizaciones Políticas y de masas (Según la Constitución)
+30,Asociaciones Sociales
+31,Empresas de Capital totalmente Extranjero
+32,Organizaciones Sindicales
+33,Organizaciones de masas
+34,Asociaciones profesionales
+35,Empresas Mixtas (Mayoritariamente extranjero )
+36,Contrato de Asociación Económica
+38,Organizaciones Económicas Estatales tipo Empresa
+39,Sucursal de Sociedad mercantil de capital  mixto
+40,Sucursal de Sociedad mercantil de capital  totalmente cubano
+41,Banco Extranjero
+42,Bancos S.A 100% Cubano
+43,Filial de Sociedad mercantil de capital  mixto
+44,Banco Central
+45,Financieras SA
+46,Financieras Mixtas
+47,Financiera Extranjera
+48,Casas de Cambios
+49,Empresa de Seguro Estatal
+50,Empresas de seguro S.A
+51,"Organización Superior de Dirección, OSD"
+52,Filial de empresa de capital totalmente extranjero
+53,Banco Mixto Estatal-Extranjero(Mayoritariamente Estatal)
+54,Financieras Mixtas Extranjera-Estatal (mayormente Extranjero)
+55,Filial de Sociedades Mercantiles
+56,Proyectos de Desarrollo Local
+88,Desconocido
+92,Códigos de Trabajo
+93,Oficina Central
+94,Sucursales
+95,UEB
+96,UB
+97,UEB AUTORIZADA

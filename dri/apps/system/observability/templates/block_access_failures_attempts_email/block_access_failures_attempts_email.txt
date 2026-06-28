@@ -1,0 +1,20 @@
+Estimado/a
+
+Le informamos que su cuenta ha sido bloqueada debido a múltiples intentos fallidos de inicio de sesión. Por motivos de seguridad, también hemos bloqueado la dirección IP desde la que se realizaron estos intentos.
+
+Detalles del bloqueo:
+- Nombre de Usuario: {{ username }}
+- Dirección IP Bloqueada: {{ remote_ip }}
+- Hora del Bloqueo: {{ datetime }}
+
+Si usted realizó estos intentos fallidos, por favor, espere {{ cool_off_minutes }} minutos antes de reintentar.
+
+Si desea cambiar su contraseña acceda a través de este enlace:
+
+{{ password_reset_url }}
+
+Si no reconoce esta actividad, le recomendamos que se ponga en contacto con nuestro equipo de soporte inmediatamente para asegurar su cuenta.
+
+Lamentamos los inconvenientes que esto pueda causar y agradecemos su comprensión mientras trabajamos para mantener la seguridad de su cuenta.
+
+Atentamente, Equipo de DRI.

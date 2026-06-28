@@ -1,0 +1,85 @@
+version: '3.8'
+
+services:
+  database:
+    container_name: dri_dev_db
+    image: postgres:14-alpine
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - dri_postgres:/var/lib/postgresql/data/
+    ports:
+      - "${DATABASE_PORT:-5432}:5432"
+    networks:
+      - net_dri_dev
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # minio:
+  #   container_name: dri_dev_minio
+  #   image: minio/minio
+  #   restart: unless-stopped
+  #   ports:
+  #     - "${AWS_ACCESS_PORT:-9003}:9003"
+  #     - "${AWS_INTERFACE_PORT:-9004}:9004"
+  #   environment:
+  #     MINIO_ROOT_USER: ${AWS_ACCESS_KEY_ID}
+  #     MINIO_ROOT_PASSWORD: ${AWS_SECRET_ACCESS_KEY}
+  #   command: server /data --console-address ":9004"
+  #   volumes:
+  #     - minio-data:/data
+  #   networks:
+  #     - net_dri_dev
+  #   healthcheck:
+  #     test: ["CMD", "curl", "--fail", "http://localhost:9003/minio/health/live"]
+  #     interval: 30s
+  #     timeout: 10s
+  #     retries: 3
+
+#   dri-api:
+  
+#     image: dri-api:V0.3.0
+#     container_name: dri_dev_api
+#     restart: unless-stopped
+#     ports:
+#       - "8000:8000"
+#     environment:
+#       - DATABASE_URL=postgres://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@database:5432/dri
+#     # - MINIO_ENDPOINT=minio:9003
+#     # - MINIO_ACCESS_KEY=${AWS_ACCESS_KEY_ID}
+#     # - MINIO_SECRET_KEY=${AWS_SECRET_ACCESS_KEY}
+#     # - MINIO_BUCKET_NAME=${AWS_STORAGE_BUCKET_NAME}
+#     depends_on:
+#       database:
+#         condition: service_healthy
+#     # minio:
+#     #   condition: service_healthy
+#     networks:
+#       - net_dri_dev
+#     volumes:
+#       - ./:/app
+#   dri-web:
+#     image: dri-web:V0.3.0
+#     container_name: dri_dev_web
+#     restart: unless-stopped
+#     ports:
+#       - "3000:3000"
+#     depends_on:
+#       dri-api:
+#         condition: service_started
+#     networks:
+#       - net_dri_dev
+#     environment:
+#       - NODE_ENV=production
+networks:
+  net_dri_dev:
+    driver: bridge
+
+volumes:
+  dri_postgres:
+#   minio-data:

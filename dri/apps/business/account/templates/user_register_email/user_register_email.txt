@@ -1,0 +1,9 @@
+Hola {{ name }},
+
+Usted ha sido invitado(a) para acceder a la plataforma de gestión de Ecosistemas de Inovación:.
+{{ message }}
+
+Copie y pegue el enlace debajo en el navegador:
+{{ register_link }}
+
+Equipo de DRI.
