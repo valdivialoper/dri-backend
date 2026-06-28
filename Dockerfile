@@ -64,16 +64,16 @@ WORKDIR /app
 COPY ./science_plan ./science_plan/
 
 # Copy entrypoint script
-COPY entrypoint.sh /app/entrypoint.sh
+# COPY entrypoint.sh /app/entrypoint.sh
 
 # Convert Windows-style CRLF to Unix LF
-RUN dos2unix /app/entrypoint.sh
+# RUN dos2unix /app/entrypoint.sh
 
 # Ensure script is executable
-RUN chmod +x /app/entrypoint.sh
+# RUN chmod +x /app/entrypoint.sh
 
 # Expose port 8080
 EXPOSE 8000
 
 # Set the entry point
-CMD ["sh", "./entrypoint.sh"]
+# CMD ["sh", "./entrypoint.sh"]
